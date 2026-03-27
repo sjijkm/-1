@@ -1,0 +1,5 @@
+{
+  "name": "农业大棚智能管理系统",
+  "description": "基于 React + Express + SQLite 的农业大棚智能管理系统，包含温室、环境、设备、作物、用户及论坛管理功能。",
+  "requestFramePermissions": []
+}
